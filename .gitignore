@@ -1,0 +1,8 @@
+opencv_venv/
+__pycache__/
+*.dll
+*.pyd
+*.exe
+*.zip
+*.mp4
+.env
