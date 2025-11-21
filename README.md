@@ -24,7 +24,7 @@ ctypes (Win32 API) for keyboard input simulation
 
 PROJECT STRUCTURE:
 .
-├── cursor.py          # Main gesture detection & controller logic
+├── controller.py          # Main gesture detection & controller logic
 ├── keys.py            # Keyboard press/release logic (ctypes)
 └── requirements.txt   # Project dependencies
 
@@ -36,7 +36,7 @@ git clone https://github.com/Carol-here/Gesture-based-FireboyAndWatergirl-Online
 pip install -r requirements.txt
 
 3.Run this project:
-python cursor.py
+python controller.py
 (Note after 3rd step a webcam will appear. Move your left hand for Watergirl and right hand for Fireboy)
 
 HOW TO USE:
